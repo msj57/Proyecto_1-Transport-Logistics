@@ -1,0 +1,11 @@
+{
+    "/api/valhalla": {
+        "target": "https://valhalla1.openstreetmap.de/route",
+        "secure": false,
+        "changeOrigin": true,
+        "pathRewrite": {
+            "^/api/valhalla": ""
+        },
+        "logLevel": "debug"
+    }
+}

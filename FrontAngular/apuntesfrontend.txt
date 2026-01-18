@@ -1,0 +1,17 @@
+página con modelos disponibles para comprar
+página con nuestra flota adquirida
+página con flota en uso
+
+en la página de la flota en uso:
+dividir por días
+columna salida y llegada (por dia)
+cambiar taller por "Central"
+añadir costes / beneficios
+
+rutas mostrar diferentes filtros:
+botón "See all"
+Slider de la izquierda para elegir día (y que se muestren las rutas operativas ese día primero)
+
+poner logo en algún lado que quede bien
+praefectus (nombre compañia)
+
